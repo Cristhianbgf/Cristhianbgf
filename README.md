@@ -6,10 +6,6 @@
 
 Environmental engineering graduate from Cusco, Peru. I analyze climate and geospatial data with machine and deep learning, using Python, R and Java.
 
-## Research
-
-I work with climate and water data from Peru and the Andes, using machine learning and open datasets to study climate projections, extreme events and drought. I’m also moving into climate change and sustainability consulting, where climate data and models inform physical climate-risk and adaptation decisions.
-
 I’m open to collaborating on climate and water projects, and I’m currently expanding my skills in machine learning and deep learning.
 
 ## Selected work
