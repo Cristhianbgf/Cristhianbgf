@@ -2,7 +2,7 @@
 
 ### Hi there, I’m Cristhian
 
-<img src="imagenes/presentacion.svg" alt="Climate data science, machine learning for climate, water and drought risk, Andean hydroclimate" />
+<img src="imagenes/presentacion.svg" alt="Climate data science, machine learning, geospatial analysis" />
 
 Environmental engineering graduate from Cusco, Peru. I analyze climate and geospatial data with machine and deep learning, using Python, R and Java.
 
