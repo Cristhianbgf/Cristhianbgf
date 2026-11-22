@@ -4,7 +4,7 @@
 
 <img src="imagenes/presentacion.svg" alt="Climate data science, machine learning for climate, water and drought risk, Andean hydroclimate" />
 
-Environmental engineering graduate from Cusco, Peru, working on climate data science and machine learning.
+Environmental engineering graduate from Cusco, Peru. I analyze climate and geospatial data with machine and deep learning, using Python, R and Java.
 
 ## Research
 
