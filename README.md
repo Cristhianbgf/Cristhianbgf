@@ -10,6 +10,7 @@ I’m open to collaborating on climate and water projects, and I’m currently e
 
 ## Selected work
 
+- [tambogrande-flood-modeling](https://github.com/Cristhianbgf/tambogrande-flood-modeling): HEC-HMS and HEC-RAS 2D modelling of the 2023 Piura River flood
 - [CMIP6-CUSCO](https://github.com/Cristhianbgf/CMIP6-CUSCO): climate projections for Cusco
 - [peru-basin-drought](https://github.com/Cristhianbgf/peru-basin-drought): drought and water demand in Peru’s basins
 - [urubamba-snow-ice-mapping](https://github.com/Cristhianbgf/urubamba-snow-ice-mapping): snow and ice mapping with Sentinel-2
