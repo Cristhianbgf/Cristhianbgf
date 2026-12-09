@@ -4,7 +4,7 @@
 
 <img src="imagenes/presentacion.svg" alt="Climate data science, hydrological modelling, machine learning, geospatial analysis" />
 
-Environmental engineering graduate from Cusco, Peru. I analyze climate and geospatial data with machine and deep learning, using Python, R and Java.
+Environmental engineering graduate from Cusco, Peru. I analyze climate, water and geospatial data with machine and deep learning, using Python, R and Java.
 
 I’m open to collaborating on climate and water projects, and I’m currently expanding my skills in machine learning and deep learning.
 
