@@ -2,7 +2,7 @@
 
 ### Hi there, I’m Cristhian
 
-<img src="imagenes/presentacion.svg" alt="Climate data science, machine learning, geospatial analysis" />
+<img src="imagenes/presentacion.svg" alt="Climate data science, hydrological modelling, machine learning, geospatial analysis" />
 
 Environmental engineering graduate from Cusco, Peru. I analyze climate and geospatial data with machine and deep learning, using Python, R and Java.
 
@@ -10,6 +10,7 @@ I’m open to collaborating on climate and water projects, and I’m currently e
 
 ## Selected work
 
+- [huancane-rsminerve](https://github.com/Cristhianbgf/huancane-rsminerve): water supply and availability of the Huancané River with RS MINERVE, with a supply–demand balance
 - [tambogrande-flood-modeling](https://github.com/Cristhianbgf/tambogrande-flood-modeling): HEC-HMS and HEC-RAS 2D modelling of the 2023 Piura River flood
 - [CMIP6-CUSCO](https://github.com/Cristhianbgf/CMIP6-CUSCO): climate projections for Cusco
 - [peru-basin-drought](https://github.com/Cristhianbgf/peru-basin-drought): drought and water demand in Peru’s basins
@@ -35,9 +36,9 @@ I’m open to collaborating on climate and water projects, and I’m currently e
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/titulo-clima-oscuro.svg"><img src="iconos/titulo-clima-claro.svg" width="20" height="20" alt=""></picture> Climate & Geospatial Data</h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/titulo-clima-oscuro.svg"><img src="iconos/titulo-clima-claro.svg" width="20" height="20" alt=""></picture> Water, Climate & Geospatial Data</h3>
 <img src="iconos/clima.svg" alt="xarray, Earth Engine, ArcGIS, QGIS" />
-<br/><sub>xarray • CMIP6 • ERA5 • PISCO • Earth Engine • ArcGIS • QGIS • AutoCAD</sub>
+<br/><sub>RS MINERVE • HEC-HMS • HEC-RAS • xarray • CMIP6 • ERA5 • PISCO • Earth Engine • ArcGIS • QGIS • AutoCAD</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/titulo-reproducibilidad-oscuro.svg"><img src="iconos/titulo-reproducibilidad-claro.svg" width="20" height="20" alt=""></picture> Reproducible Research</h3>
