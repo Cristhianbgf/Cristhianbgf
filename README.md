@@ -10,6 +10,7 @@ I’m open to collaborating on climate and water projects, and I’m currently e
 
 ## Selected work
 
+- [bellinge-sewer-twin](https://github.com/Cristhianbgf/bellinge-sewer-twin): sensor checks, an EPA SWMM model against SCADA data and storm replay of operating rules for a combined sewer
 - [huancane-rsminerve](https://github.com/Cristhianbgf/huancane-rsminerve): water supply and availability of the Huancané River with RS MINERVE, with a supply–demand balance
 - [tambogrande-flood-modeling](https://github.com/Cristhianbgf/tambogrande-flood-modeling): HEC-HMS and HEC-RAS 2D modelling of the 2023 Piura River flood
 - [CMIP6-CUSCO](https://github.com/Cristhianbgf/CMIP6-CUSCO): climate projections for Cusco
