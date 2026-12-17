@@ -10,6 +10,7 @@ I’m open to collaborating on climate and water projects, and I’m currently e
 
 ## Selected work
 
+- [bellinge-sewer-twin](https://github.com/Cristhianbgf/bellinge-sewer-twin): sensor checks, an EPA SWMM model against SCADA data and storm replay of operating rules for a combined sewer
 - [huancane-rsminerve](https://github.com/Cristhianbgf/huancane-rsminerve): water supply and availability of the Huancané River with RS MINERVE, with a supply–demand balance
 - [tambogrande-flood-modeling](https://github.com/Cristhianbgf/tambogrande-flood-modeling): HEC-HMS and HEC-RAS 2D modelling of the 2023 Piura River flood
 - [CMIP6-CUSCO](https://github.com/Cristhianbgf/CMIP6-CUSCO): climate projections for Cusco
@@ -38,7 +39,7 @@ I’m open to collaborating on climate and water projects, and I’m currently e
 <td width="50%" align="center" valign="top">
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/titulo-clima-oscuro.svg"><img src="iconos/titulo-clima-claro.svg" width="20" height="20" alt=""></picture> Water, Climate & Geospatial Data</h3>
 <img src="iconos/clima.svg" alt="xarray, Earth Engine, ArcGIS, QGIS" />
-<br/><sub>RS MINERVE • HEC-HMS • HEC-RAS • xarray • CMIP6 • ERA5 • PISCO • Earth Engine • ArcGIS • QGIS • AutoCAD</sub>
+<br/><sub>EPA SWMM • RS MINERVE • HEC-HMS • HEC-RAS • xarray • CMIP6 • ERA5 • PISCO • Earth Engine • ArcGIS • QGIS • AutoCAD</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="iconos/titulo-reproducibilidad-oscuro.svg"><img src="iconos/titulo-reproducibilidad-claro.svg" width="20" height="20" alt=""></picture> Reproducible Research</h3>
